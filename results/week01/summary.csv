@@ -1,0 +1,4 @@
+file,width,height,channels,dtype,min,max,mean,gray_min,gray_max,hsv_min,hsv_max
+color_blocks.png,320,240,3,uint8,30,220,129.167,84,220,0,220
+gradient.png,320,240,3,uint8,0,255,148.601,67,226,0,255
+shapes.png,320,240,3,uint8,32,250,81.604,40,250,0,250

@@ -1,0 +1,7 @@
+scene,contour_id,label,area,perimeter,vertices,x,y,width,height
+success,1,rectangle,14282.0,483.94,4,220,71,122,121
+success,2,triangle,7687.0,424.74,3,56,74,109,137
+success,3,circle,6598.0,304.74,8,69,244,93,93
+success,4,polygon_5,4874.0,279.14,5,275,220,83,82
+failure,1,polygon_5,28005.5,667.87,5,65,78,221,141
+failure,2,triangle,4333.0,302.74,3,311,176,109,76
